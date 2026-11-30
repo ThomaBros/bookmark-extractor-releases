@@ -1,6 +1,6 @@
 {
-  "version": "0.3.3",
-  "file": "AccountSwitcher-0.3.3.exe",
-  "sha256": "649484f5526fc7b7203ac6198de7ed55445aae209b7627ffc5109fd39c00a6d7",
-  "notes": "New window: several windows, same accounts, each window can show a different account. Pin to front. Resize by hand. F11 full screen."
+  "version": "0.3.4",
+  "file": "AccountSwitcher-0.3.4.exe",
+  "sha256": "7eaa4ed31ed7cfd70376f9b7634286de417c183a5a53ee79f61b26cae7713ac0",
+  "notes": "Window can be made about 400f normal size. New window, pin to front, resize by hand, F11 full screen."
 }
