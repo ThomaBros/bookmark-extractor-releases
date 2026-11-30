@@ -1,4 +1,6 @@
 {
-  "version": "0.1.0",
-  "notes": "Account Switcher for Claude: fold strip, shared folder, version check"
+  "version": "0.2.0",
+  "file": "tools/AccountSwitcher-0.2.0.exe",
+  "sha256": "d627bd9d4e1b9045734c864fce781f56b424061ee3e6647941382dc5ebd99b30",
+  "notes": "One progress file in the shared folder, centred folded strip, no scrolling, clearer settings"
 }
