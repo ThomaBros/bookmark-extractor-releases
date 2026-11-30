@@ -1,6 +1,6 @@
 {
-  "version": "0.2.0",
-  "file": "tools/AccountSwitcher-0.2.0.exe",
-  "sha256": "d627bd9d4e1b9045734c864fce781f56b424061ee3e6647941382dc5ebd99b30",
-  "notes": "One progress file in the shared folder, centred folded strip, no scrolling, clearer settings"
+  "version": "0.3.0",
+  "file": "tools/AccountSwitcher-0.3.0.exe",
+  "sha256": "407ce1e1c30aa405c64864fc4d0d86bb6ca10627ca201f5bf6fbeda49d854954",
+  "notes": "Self-update: check, confirm, verified download, restart. Automatic when ticked."
 }
