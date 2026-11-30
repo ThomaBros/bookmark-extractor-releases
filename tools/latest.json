@@ -1,6 +1,6 @@
 {
   "version": "0.3.2",
-  "file": "tools/AccountSwitcher-0.3.2.exe",
+  "file": "AccountSwitcher-0.3.2.exe",
   "sha256": "50c0b6acb16dfa50c49b6b12f7627ad50726b35e9e7826aa49c3f68985d1d7e2",
   "notes": "Window resizes freely by hand. Sidebar scrolls up and down, never sideways. F11 full screen, Esc leaves it."
 }
