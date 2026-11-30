@@ -1,6 +1,6 @@
 {
-  "version": "0.3.5",
-  "file": "AccountSwitcher-0.3.5.exe",
-  "sha256": "f4f908d9b1e4d3444925c9332283ea3685c0ec9c7d9bff5ee22c2444d9bf46ff",
-  "notes": "Zoom the whole window: Ctrl + mouse wheel, Ctrl + / - / 0, or the buttons in the footer."
+  "version": "0.3.6",
+  "file": "AccountSwitcher-0.3.6.exe",
+  "sha256": "d94ed4b8a2caad26782ec2f1adb7cf03ae8695ef1ea6a31d3429a5066fca0a4d",
+  "notes": "Fix overlapping account rows in a narrow window. Zoom: Ctrl + mouse wheel, Ctrl + / - / 0."
 }
