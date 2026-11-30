@@ -1,6 +1,6 @@
 {
-  "version": "0.3.6",
-  "file": "AccountSwitcher-0.3.6.exe",
-  "sha256": "d94ed4b8a2caad26782ec2f1adb7cf03ae8695ef1ea6a31d3429a5066fca0a4d",
-  "notes": "Fix overlapping account rows in a narrow window. Zoom: Ctrl + mouse wheel, Ctrl + / - / 0."
+  "version": "0.3.7",
+  "file": "AccountSwitcher-0.3.7.exe",
+  "sha256": "9b0ec4aac96a8d4ce4e562a9d09923241c2f3a8ba4e2e545b2adac5dd8bcf298",
+  "notes": "Claude app launch now reports whether it stayed open and writes a log."
 }
