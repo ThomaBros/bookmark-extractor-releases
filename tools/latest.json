@@ -1,6 +1,6 @@
 {
-  "version": "0.3.2",
-  "file": "AccountSwitcher-0.3.2.exe",
-  "sha256": "50c0b6acb16dfa50c49b6b12f7627ad50726b35e9e7826aa49c3f68985d1d7e2",
-  "notes": "Window resizes freely by hand. Sidebar scrolls up and down, never sideways. F11 full screen, Esc leaves it."
+  "version": "0.3.3",
+  "file": "AccountSwitcher-0.3.3.exe",
+  "sha256": "649484f5526fc7b7203ac6198de7ed55445aae209b7627ffc5109fd39c00a6d7",
+  "notes": "New window: several windows, same accounts, each window can show a different account. Pin to front. Resize by hand. F11 full screen."
 }
