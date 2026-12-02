@@ -1,6 +1,6 @@
 {
-  "version": "0.3.7",
-  "file": "AccountSwitcher-0.3.7.exe",
-  "sha256": "9b0ec4aac96a8d4ce4e562a9d09923241c2f3a8ba4e2e545b2adac5dd8bcf298",
-  "notes": "Claude app launch now reports whether it stayed open and writes a log."
+  "version": "0.3.8",
+  "file": "AccountSwitcher-0.3.8.exe",
+  "sha256": "c9ad14b124e78ee172174592c07476fa4d5838eb48ab9148cd5f00518f96cd91",
+  "notes": "Finds Claude.exe by itself when the saved path is wrong, and remembers the path."
 }
