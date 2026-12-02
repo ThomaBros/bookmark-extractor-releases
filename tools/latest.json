@@ -1,6 +1,6 @@
 {
-  "version": "0.3.8",
-  "file": "AccountSwitcher-0.3.8.exe",
-  "sha256": "c9ad14b124e78ee172174592c07476fa4d5838eb48ab9148cd5f00518f96cd91",
-  "notes": "Finds Claude.exe by itself when the saved path is wrong, and remembers the path."
+  "version": "0.3.9",
+  "file": "AccountSwitcher.exe",
+  "sha256": "d3f89c16a16fdf598e006b648eddc0f8d306161ee529065581f91f8b41d93215",
+  "notes": "Logo icon; one fixed file name, so shortcuts and pins survive updates."
 }
