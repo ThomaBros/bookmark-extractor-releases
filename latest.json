@@ -1,8 +1,8 @@
 {
-  "version": "1.2.5",
-  "versionCode": 9,
-  "apk": "apk/BookmarkExtractor-1.2.5.apk",
+  "version": "1.2.6",
+  "versionCode": 10,
+  "apk": "apk/BookmarkExtractor-1.2.6.apk",
   "size": 4135009,
-  "sha256": "a89e9c6b0461a22822514f3005a0472e256283640321ad24c0b40d551a5b4853",
-  "notes": "Import can read X bookmarks exported with Unstash (JSON); they go into collection X."
+  "sha256": "811869b9ecb8f47885068dfc90a60dcf13c9318907432b6a60efa42b3d56d8de",
+  "notes": "Uses far fewer cloud reads: opens from the phone's copy and downloads only changes, so the free daily limit is not used up."
 }
