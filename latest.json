@@ -1,8 +1,8 @@
 {
-  "version": "1.3.1",
-  "versionCode": 12,
-  "apk": "apk/BookmarkExtractor-1.3.1.apk",
-  "size": 2561527,
-  "sha256": "399b3e853da139ff873a78117ad6c5b245d984bf0768c9269570a8380e637bc7",
-  "notes": "Shows the app version and the lowest Android it needs (Android 8 or newer)."
+  "version": "1.3.2",
+  "versionCode": 13,
+  "apk": "apk/BookmarkExtractor-1.3.2.apk",
+  "size": 2577911,
+  "sha256": "9393aae089fff3404d5c24409b8af30618f8b9ef90ca03c9faa259d7651ee153",
+  "notes": "X posts now show their picture, author and text. Posts you already saved are repaired while the app is open."
 }
