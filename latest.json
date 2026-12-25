@@ -1,8 +1,8 @@
 {
-  "version": "1.3.3",
-  "versionCode": 14,
-  "apk": "apk/BookmarkExtractor-1.3.3.apk",
+  "version": "1.3.4",
+  "versionCode": 15,
+  "apk": "apk/BookmarkExtractor-1.3.4.apk",
   "size": 2577911,
-  "sha256": "e96cfd763b8fbb1a02bdd1423a06ee5a6f911f0f9a53b7e45b162d7a4997d7ff",
-  "notes": "Version, copyright and contact line at the bottom of Settings and the sign-in page."
+  "sha256": "e7c68c0166c24c392cac7c8667c06ae86b857cd167735a6969d33b4a93c7332a",
+  "notes": "New contact address: hello@thomabros.co.uk."
 }
