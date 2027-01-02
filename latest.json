@@ -1,8 +1,8 @@
 {
-  "version": "1.3.5",
-  "versionCode": 16,
-  "apk": "apk/BookmarkExtractor-1.3.5.apk",
-  "size": 2577915,
-  "sha256": "1eb556ade560c2056a786f357c834dcf25d022ccec89d7f4aac50b7a3ac75804",
-  "notes": "Updates now also work on Android 9."
+  "version": "1.3.6",
+  "versionCode": 17,
+  "apk": "apk/BookmarkExtractor-1.3.6.apk",
+  "size": 2782304,
+  "sha256": "665997d9857100ebe0d991472ef70a29f5b929c1fa1a40f5d670dd5a322f7cb2",
+  "notes": "New: How to use it in the settings. Works on Android 5.1 and newer."
 }
